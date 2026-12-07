@@ -23,9 +23,6 @@ from backend.agents.assistant_agent import AIAssistantAgent
 from backend.mcp_clients.multi_server_manager import MultiServerMCPManager
 
 
-# --------------------------------------------------
-# DATABASE DEPENDENCY
-# --------------------------------------------------
 
 def get_db():
     db = SessionLocal()
@@ -35,10 +32,6 @@ def get_db():
     finally:
         db.close()
 
-
-# --------------------------------------------------
-# APPLICATION LIFESPAN
-# --------------------------------------------------
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -101,9 +94,6 @@ async def lifespan(app: FastAPI):
     print("AI Personal Assistant stopped.")
 
 
-# --------------------------------------------------
-# CREATE FASTAPI APPLICATION
-# --------------------------------------------------
 
 app = FastAPI(
     title="AI Personal Assistant",
@@ -113,9 +103,6 @@ app = FastAPI(
 )
 
 
-# --------------------------------------------------
-# HEALTH CHECK
-# --------------------------------------------------
 
 @app.get("/health")
 async def health_check():
@@ -126,9 +113,6 @@ async def health_check():
     }
 
 
-# --------------------------------------------------
-# GET ALL CONVERSATIONS
-# --------------------------------------------------
 
 @app.get(
     "/conversations",
@@ -152,9 +136,6 @@ async def get_conversations(
     ]
 
 
-# --------------------------------------------------
-# CHAT ENDPOINT
-# --------------------------------------------------
 
 @app.post(
     "/chat",
@@ -264,9 +245,7 @@ async def chat(
         )
 
 
-# --------------------------------------------------
-# GET CONVERSATION MESSAGES
-# --------------------------------------------------
+
 
 @app.get(
     "/conversations/{session_id}/messages",
