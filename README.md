@@ -348,29 +348,6 @@ The application uses separate MCP servers to expose Google service operations.
 
 Each MCP server is responsible for its own service integration, while the multi-server MCP manager handles connections and tool routing.
 
-## Testing
-
-The project contains test files across the agent, database, MCP client, and individual MCP server modules.
-
-Run the test suite from the project root:
-
-```powershell
-python -m pytest -v
-```
-
-To run tests for a particular module:
-
-```powershell
-python -m pytest backend/agents/ -v
-```
-
-```powershell
-python -m pytest backend/database/ -v
-```
-
-```powershell
-python -m pytest backend/mcp_clients/ -v
-```
 
 ## Security Considerations
 
@@ -396,14 +373,6 @@ Building this project helped me understand:
 - Building an interactive AI application using Streamlit.
 - Organizing a modular Python backend and writing automated tests.
 
-## Future Improvements
-
-- Add support for more Google services.
-- Improve document format support in Google Drive.
-- Introduce explicit user confirmation workflows for sensitive actions.
-- Add more advanced conversation management.
-- Improve error handling and observability.
-- Support additional MCP transport mechanisms.
 
 ## Author
 
