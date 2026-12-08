@@ -4,7 +4,6 @@ import os
 from dotenv import load_dotenv
 from google import genai
 
-
 # Load environment variables from the root .env file
 load_dotenv()
 
