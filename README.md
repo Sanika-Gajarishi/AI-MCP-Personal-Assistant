@@ -96,7 +96,6 @@ The application follows an MCP-based client-server architecture.
 | Database Migrations | Alembic |
 | External APIs | Gmail, Google Calendar, Google Tasks, Google Drive |
 | Authentication | Google OAuth 2.0 |
-| Testing | Pytest |
 | Environment Management | Python Virtual Environment |
 | Version Control | Git and GitHub |
 
