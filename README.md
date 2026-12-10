@@ -185,7 +185,7 @@ Before running the project, make sure you have:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Sanika-Gajarishi/MCP-AI-Assistant.git
+git clone https://github.com/Sanika-Gajarishi/AI-MCP-Personal-Assistant
 ```
 
 Navigate into the project:
