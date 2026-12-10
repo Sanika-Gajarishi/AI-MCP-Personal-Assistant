@@ -1,4 +1,4 @@
-# AI Personal Assistant using MCP
+# AI MCP Personal Assistant.
 
 An MCP-AI-Assistant built using **Python, FastAPI, Google Gemini, and the Model Context Protocol (MCP)**. It integrates multiple Google services through independent MCP servers, allowing users to interact with Gmail, Google Calendar, Google Tasks, and Google Drive using natural language.
 
